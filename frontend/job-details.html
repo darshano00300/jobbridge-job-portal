@@ -1,0 +1,60 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Details | JobBridge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Job<span>Bridge</span></a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#jobs">Find Jobs</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="#" class="login-btn">Login</a>
+            <a href="#" class="register-btn">Register</a>
+        </div>
+    </header>
+
+    <main class="details-container">
+
+        <a href="index.html" class="back-link">← Back to Jobs</a>
+
+        <section class="details-card">
+           <div class="company-icon" id="companyIcon"></div>
+
+<h1 id="jobTitle"></h1>
+<p class="company" id="companyName"></p>
+
+<div class="details-info">
+    <span id="jobLocation"></span>
+    <span id="jobSalary"></span>
+    <span id="jobType"></span>
+</div>
+
+<hr>
+
+<h2>Job Description</h2>
+<p id="jobDescription"></p>
+
+<h2>Required Skills</h2>
+<ul id="jobSkills"></ul>
+
+<h2>Experience</h2>
+<p id="jobExperience"></p>
+
+<button class="apply-btn" type="button">Apply Now</button>
+
+        </section>
+
+    </main>
+<script src="js/job-details.js"></script>
+</body>
+</html>

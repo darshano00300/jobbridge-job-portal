@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | JobBridge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <a href="index.html" class="logo">Job<span>Bridge</span></a>
+    <nav><a href="index.html">Home</a></nav>
+    <div class="nav-buttons">
+        <a href="login.html" class="login-btn">Login</a>
+    </div>
+</header>
+
+<main class="auth-container">
+    <section class="auth-card">
+        <h1>Create Account</h1>
+        <p class="company">Join JobBridge and find your opportunity.</p>
+
+        <form id="registerForm">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required>
+
+            <label for="registerEmail">Email</label>
+            <input type="email" id="registerEmail" required>
+
+            <label for="registerPassword">Password</label>
+            <input type="password" id="registerPassword" minlength="8" required>
+
+            <label for="role">Account Type</label>
+            <select id="role" required>
+                <option value="">Select account type</option>
+                <option value="JOB_SEEKER">Job Seeker</option>
+                <option value="RECRUITER">Recruiter</option>
+            </select>
+
+            <button class="apply-btn" type="submit">Create Account</button>
+        </form>
+
+        <p id="registerMessage"></p>
+
+        <p class="auth-switch">
+            Already have an account? <a href="login.html">Login</a>
+        </p>
+    </section>
+</main>
+
+<script src="js/auth.js"></script>
+</body>
+</html>

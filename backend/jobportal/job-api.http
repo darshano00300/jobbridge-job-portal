@@ -1,0 +1,34 @@
+### 1. Create a job
+POST http://localhost:8080/api/jobs
+Content-Type: application/json
+
+{
+  "title": "Java Backend Developer",
+  "company": "Tech Solutions",
+  "location": "Bengaluru",
+  "salary": "4-6 LPA",
+  "jobType": "Full Time",
+  "description": "Looking for a Java developer with knowledge of Spring Boot, MySQL and REST APIs."
+}
+
+### 2. Get all jobs
+GET http://localhost:8080/api/jobs
+
+### 3. Get job by ID
+GET http://localhost:8080/api/jobs/1
+
+### 4. Update job
+PUT http://localhost:8080/api/jobs/1
+Content-Type: application/json
+
+{
+  "title": "Senior Java Developer",
+  "company": "Tech Solutions",
+  "location": "Bengaluru",
+  "salary": "6-8 LPA",
+  "jobType": "Full Time",
+  "description": "Looking for an experienced Java developer."
+}
+
+### 5. Delete job
+DELETE http://localhost:8080/api/jobs/1

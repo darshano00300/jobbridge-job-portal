@@ -1,0 +1,105 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JobBridge | Find Your Next Job</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Job<span>Bridge</span></a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="#jobs">Find Jobs</a>
+            <a href="#">Companies</a>
+        </nav>
+
+        <div class="nav-buttons">
+            <a href="#" class="login-btn">Login</a>
+            <a href="#" class="register-btn">Register</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <p class="tagline">YOUR CAREER STARTS HERE</p>
+
+            <h1>Find a job that<br>matches your <span>ambition.</span></h1>
+
+            <p class="hero-description">
+                Discover opportunities, connect with companies
+                and take the next step in your career.
+            </p>
+
+            <div class="search-box">
+                <input type="text" placeholder="Job title or keyword">
+                <input type="text" placeholder="Location">
+                <button type="button">Search Jobs</button>
+            </div>
+
+            <p class="popular">
+                Popular: Java Developer · Web Developer · Software Engineer
+            </p>
+        </section>
+
+        <section class="jobs-section" id="jobs">
+            <div class="section-heading">
+                <div>
+                    <p class="tagline">OPPORTUNITIES FOR YOU</p>
+                    <h2>Featured Jobs</h2>
+                </div>
+                <a href="#">View all jobs →</a>
+            </div>
+
+            <div class="job-container">
+
+                <article class="job-card">
+                    <div class="company-icon">T</div>
+                    <h3>Java Backend Developer</h3>
+                    <p class="company">Tech Solutions</p>
+                    <div class="job-details">
+                        <span>Bengaluru</span>
+                        <span>₹4–6 LPA</span>
+                    </div>
+                    <span class="job-type">Full Time</span>
+                    <button onclick="openJob(1)">View Details</button>
+                </article>
+
+                <article class="job-card">
+                    <div class="company-icon">D</div>
+                    <h3>Frontend Developer</h3>
+                    <p class="company">Digital Works</p>
+                    <div class="job-details">
+                        <span>Remote</span>
+                        <span>₹3–5 LPA</span>
+                    </div>
+                    <span class="job-type">Full Time</span>
+                    <button onclick="openJob(2)">View Details</button>
+                </article>
+
+                <article class="job-card">
+                    <div class="company-icon">C</div>
+                    <h3>Software Engineer Intern</h3>
+                    <p class="company">CodeCraft</p>
+                    <div class="job-details">
+                        <span>Hyderabad</span>
+                        <span>₹15K/month</span>
+                    </div>
+                    <span class="job-type">Internship</span>
+                    <button onclick="openJob(3)">View Details</button>
+                </article>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 JobBridge. Built to connect talent with opportunity.</p>
+    </footer>
+<script src="js/app.js"></script>
+</body>
+</html>

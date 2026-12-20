@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for Job | JobBridge</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Job<span>Bridge</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#jobs">Find Jobs</a>
+        </nav>
+    </header>
+
+    <main class="details-container">
+        <a href="index.html" class="back-link">← Back to Jobs</a>
+
+        <section class="details-card">
+            <h1>Apply for this Job</h1>
+            <p class="company">Complete the form below to submit your application.</p>
+
+            <form id="applicationForm">
+
+                <label for="jobTitle">Job Position</label>
+                <input type="text" id="jobTitle" readonly>
+
+                <label for="fullName">Full Name</label>
+                <input type="text" id="fullName" placeholder="Enter your full name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" placeholder="Enter your phone number"
+                       pattern="[0-9]{10}" maxlength="10" required>
+
+                <label for="qualification">Highest Qualification</label>
+                <input type="text" id="qualification" placeholder="Example: BSc Computer Science" required>
+
+                <label for="coverLetter">Why should we hire you?</label>
+                <textarea id="coverLetter" rows="5"
+                          placeholder="Tell us briefly about yourself..." required></textarea>
+
+                <button class="apply-btn" type="submit">Submit Application</button>
+
+            </form>
+
+            <p id="formMessage"></p>
+        </section>
+    </main>
+
+    <script src="js/apply.js"></script>
+</body>
+</html>
